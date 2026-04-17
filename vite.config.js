@@ -8,6 +8,10 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
 
+      preview: {
+        allowedHosts: ['wimp-thus-remnant.ngrok-free.dev']
+      },
+
       devOptions: {
         enabled: true // permite testar PWA no dev
       },
